@@ -1,0 +1,1 @@
+©️  Fukuoka Weightlifting Association
