@@ -13,7 +13,7 @@
 <br><br><br>
 
 ## 運用方針
->[githubでの運用について](https://github.com/taku300/FWA/issues/22)
+>[githubでの運用について](https://github.com/taku300/FWA/issues/22)  
 >[Services, Libs, Consts使用方法](https://github.com/taku300/FWA/issues/35)
 
 <br><br><br>
