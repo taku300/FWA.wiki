@@ -14,6 +14,7 @@
 
 ## 運用方針
 >[githubでの運用について](https://github.com/taku300/FWA/issues/22)
+>[](https://github.com/taku300/FWA/issues/35)
 
 <br><br><br>
 
