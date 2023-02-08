@@ -14,10 +14,10 @@
 
 ## 運用方針
 >[githubでの運用について](https://github.com/taku300/FWA/issues/22)  
+>[gitの運用について](https://github.com/taku300/FWA/issues/77)  
 >[Services, Libs, Consts使用方法](https://github.com/taku300/FWA/issues/35)  
 >[ログ設計](https://github.com/taku300/FWA/issues/71)  
 >[コメントのルール](https://github.com/taku300/FWA/issues/76)  
->[gitの運用について](https://github.com/taku300/FWA/issues/77)
 
 <br><br><br>
 
