@@ -15,7 +15,8 @@
 ## 運用方針
 >[githubでの運用について](https://github.com/taku300/FWA/issues/22)  
 >[Services, Libs, Consts使用方法](https://github.com/taku300/FWA/issues/35)  
->[ログ設計](https://github.com/taku300/FWA/issues/71)
+>[ログ設計](https://github.com/taku300/FWA/issues/71)  
+>[コメントのルール](https://github.com/taku300/FWA/issues/76)
 
 <br><br><br>
 
