@@ -56,9 +56,7 @@
 
 
 ## ER図
-<img width="675" alt="image" src="https://user-images.githubusercontent.com/81466754/230762393-2a6495b8-1458-4156-bc8f-7b7e23588fdc.png">
-
-[テーブル定義](https://github.com/taku300/fippo_map/pull/7)
+<img width="283" alt="image" src="https://user-images.githubusercontent.com/81466754/234778698-4b84ab38-27d9-498b-a19a-32838e1ed352.png">
 
 ## サイトURL
 [福岡県ウエイトリフティング協会公式ホームページ](https://fukuoka-weight.com/)
