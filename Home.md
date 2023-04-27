@@ -51,6 +51,27 @@
 
 <br><br><br>
 
+## figumaURL
+[福岡県ウエイトリフティング協会ホームページ作成](https://www.figma.com/file/DYxDg7lulOqgktX9IOj0Nn/Untitled?node-id=114%3A278&t=okfzA1V31IZz7Zcg-1)
+
+
+## ER図
+<img width="675" alt="image" src="https://user-images.githubusercontent.com/81466754/230762393-2a6495b8-1458-4156-bc8f-7b7e23588fdc.png">
+
+[テーブル定義](https://github.com/taku300/fippo_map/pull/7)
+
+## サイトURL
+[福岡県ウエイトリフティング協会公式ホームページ](https://fukuoka-weight.com/)
+
+## お問い合わせ
+メールアドレス: fukuda.takuma695@mail.kyutech.jp
+
+[Twitter](https://twitter.com/takuma1996300)
+
+[Instagram](https://www.instagram.com/taku300/)
+
+[Facebook](https://www.facebook.com/profile.php?id=100009593224786)
+
 ## 参考資料
 >[共有ファイルに方針を記述しているのでそちらを参照](https://drive.google.com/drive/folders/1oYy2zqIPirTr8_3VqxG-enA0WLev1wtr)
 
